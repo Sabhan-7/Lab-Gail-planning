@@ -1,1 +1,1 @@
-# Lab-Gail-planning
+# Lab-Agile-planning
